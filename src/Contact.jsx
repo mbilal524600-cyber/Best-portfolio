@@ -16,7 +16,7 @@ export default function Contact() {
             href="https://wa.me/923030962890"
             target="_blank"
             rel="noreferrer"
-            className="mt-8 inline-flex rounded-lg bg-green-600 px-6 py-3 font-semibold text-white transition-colors hover:bg-green-700"
+            className="mt-8 inline-flex rounded-lg bg-green-600 px-6 py-3 font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-green-700 hover:shadow-lg"
           >
             Chat on WhatsApp
           </a>
@@ -67,7 +67,7 @@ export default function Contact() {
 
           <button
             type="submit"
-            className="rounded-lg bg-blue-600 px-6 py-3 font-semibold text-white transition-colors hover:bg-blue-700"
+            className="rounded-lg bg-blue-600 px-6 py-3 font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-blue-700 hover:shadow-lg"
           >
             Send Message
           </button>
